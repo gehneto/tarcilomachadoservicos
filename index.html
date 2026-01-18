@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Tarcilo Machado Serviços Médicos Ltda</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tarcilo Machado Serviços Médicos Ltda – Atividade médica ambulatorial, consultas, procedimentos e atendimento em saúde em Feira de Santana - BA.">
+
+  <!-- FAVICON -->
+  <link rel="icon" type="image/png" href="https://i.postimg.cc/1z8LzfYk/Logo-G-removebg-preview.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --primary:#1f2937;
+      --accent:#0ea5a4;
+      --bg:#ffffff;
+      --bg-alt:#f9fafb;
+      --text:#111827;
+      --text-light:#6b7280;
+      --border:#e5e7eb;
+    }
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{
+      font-family:'Inter',sans-serif;
+      background:var(--bg);
+      color:var(--text);
+      line-height:1.6;
+    }
+    a{text-decoration:none;color:inherit}
+    img{max-width:100%;display:block}
+
+    header{
+      position:sticky;top:0;z-index:100;
+      background:#fff;border-bottom:1px solid var(--border);
+    }
+    .header-container{
+      max-width:1200px;margin:auto;padding:1.2rem 2rem;
+      display:flex;align-items:center;justify-content:space-between;
+    }
+    .logo{
+      font-size:1.4rem;font-weight:800;letter-spacing:-0.02em;
+    }
+    nav ul{list-style:none;display:flex;gap:2rem}
+    nav a{font-size:.9rem;font-weight:500;color:var(--text-light)}
+    nav a:hover{color:var(--text)}
+
+    .hero{background:var(--bg-alt)}
+    .hero-container{
+      max-width:1200px;margin:auto;padding:5rem 2rem;
+      display:grid;grid-template-columns:1.2fr .8fr;gap:3rem;align-items:center;
+    }
+    .hero h1{
+      font-size:2.8rem;line-height:1.2;margin-bottom:1.2rem;
+    }
+    .hero p{
+      font-size:1.05rem;color:var(--text-light);
+      margin-bottom:2rem;max-width:520px;
+    }
+    .btn{
+      display:inline-block;padding:.9rem 1.6rem;
+      border-radius:.4rem;background:var(--accent);
+      color:#fff;font-weight:600;font-size:.9rem;
+    }
+
+    section{padding:4.5rem 2rem}
+    .container{max-width:1200px;margin:auto}
+
+    .section-title{text-align:center;margin-bottom:3rem}
+    .section-title h2{font-size:2rem;margin-bottom:.6rem}
+    .section-title p{color:var(--text-light);max-width:600px;margin:auto}
+
+    .services{
+      display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+      gap:2rem;
+    }
+    .service-card{
+      border:1px solid var(--border);
+      border-radius:.6rem;padding:2rem;background:#fff;
+    }
+    .service-card h3{font-size:1.1rem;margin-bottom:.6rem}
+    .service-card p{color:var(--text-light);font-size:.95rem}
+
+    .portfolio{
+      display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+      gap:2rem;
+    }
+    .portfolio img{border-radius:.6rem}
+
+    .contact-form{
+      max-width:520px;
+      margin:0 auto;
+      border:1px solid var(--border);
+      border-radius:.6rem;
+      padding:2rem;
+      background:#fff;
+    }
+    .contact-form input,
+    .contact-form textarea{
+      width:100%;padding:.9rem;margin-bottom:1rem;
+      border:1px solid var(--border);border-radius:.4rem;
+      font-family:inherit;
+    }
+    .contact-form button{border:none;cursor:pointer;width:100%}
+
+    footer{
+      border-top:1px solid var(--border);
+      padding:2.5rem 2rem;background:#fff;
+    }
+    .footer-container{
+      max-width:1200px;margin:auto;text-align:center;
+      font-size:.85rem;color:var(--text-light);
+    }
+
+    @media(max-width:900px){
+      .hero-container{grid-template-columns:1fr}
+      nav ul{gap:1.2rem}
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="header-container">
+    <div class="logo">TM.</div>
+    <nav>
+      <ul>
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#portfolio">Portfólio</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="inicio">
+  <div class="hero-container">
+    <div>
+      <h1>Atendimento médico com excelência.</h1>
+      <p>
+        Consultas, procedimentos ambulatoriais e
+        atendimento hospitalar com responsabilidade e ética.
+      </p>
+      <a href="#contato" class="btn">Agendar Consulta</a>
+    </div>
+    <div>
+      <img src="https://images.pexels.com/photos/6129508/pexels-photo-6129508.jpeg" alt="">
+    </div>
+  </div>
+</section>
+
+<section id="servicos">
+  <div class="container">
+    <div class="section-title">
+      <h2>Nossos Serviços</h2>
+      <p>Atendimento médico completo e especializado.</p>
+    </div>
+    <div class="services">
+      <div class="service-card">
+        <h3>Consultas Médicas</h3>
+        <p>Atendimento ambulatorial com foco no paciente.</p>
+      </div>
+      <div class="service-card">
+        <h3>Procedimentos e Exames</h3>
+        <p>Procedimentos cirúrgicos e exames complementares.</p>
+      </div>
+      <div class="service-card">
+        <h3>Atendimento Hospitalar</h3>
+        <p>Atuação em pronto-socorro e unidades hospitalares.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="portfolio" style="background:var(--bg-alt)">
+  <div class="container">
+    <div class="section-title">
+      <h2>Portfólio</h2>
+      <p>Compromisso com a saúde e a vida.</p>
+    </div>
+    <div class="portfolio">
+      <img src="https://i.postimg.cc/dtPvsFJB/branding.jpg">
+      <img src="https://i.postimg.cc/K8QyDgBL/que-e-planejamento-est.jpg">
+      <img src="https://i.postimg.cc/FRk5vWqM/ximagem-varejo-o-guia-completo-de-estrategias-para-o-marketing-de-varejo-jpg-pagespeed-ic-8Gp-WxvU8.jpg">
+    </div>
+  </div>
+</section>
+
+<section id="contato">
+  <div class="container">
+    <div class="section-title">
+      <h2>Contato</h2>
+      <p>Entre em contato para mais informações.</p>
+    </div>
+    <form class="contact-form">
+      <input type="text" placeholder="Nome" required>
+      <input type="email" placeholder="E-mail" required>
+      <textarea rows="4" placeholder="Mensagem" required></textarea>
+      <button class="btn">Enviar Mensagem</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-container">
+    <p><strong>TARCILO MACHADO SERVICOS MEDICOS LTDA</strong></p>
+    <p>CNPJ: 64.070.168/0001-56</p>
+    <p>Av Getulio Vargas, 744 Sala 20 Segundo Andar – Centro – Feira de Santana / BA – CEP 44001-496</p>
+    <p>© 2026 Tarcilo Machado Serviços Médicos Ltda. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+</body>
+</html>
